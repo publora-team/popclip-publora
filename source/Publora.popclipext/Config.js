@@ -7,6 +7,7 @@
 // popclip version: 4508
 // entitlements: [network]
 // module: true
+// language: javascript
 
 const axios = require("axios");
 
